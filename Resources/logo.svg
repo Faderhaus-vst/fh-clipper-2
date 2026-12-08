@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#e7b63b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Clipper 2: geformte Kennlinie mit Punkten, Ceiling gestrichelt -->
+    <path d="M52 200 C 88 164, 104 112, 132 90 C 152 74, 172 70, 204 70"/>
+    <path d="M52 56 H 204" stroke-width="8" stroke-dasharray="14 12" stroke-opacity="0.6"/>
+  </g>
+  <g fill="#111111" stroke="#e7b63b" stroke-width="8">
+    <circle cx="100" cy="134" r="11"/>
+    <circle cx="160" cy="74" r="11"/>
+  </g>
+</svg>
