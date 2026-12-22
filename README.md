@@ -2,6 +2,8 @@
 
 A clipper with a shapeable transfer curve, by Faderhaus. VST3 for Windows, built with JUCE.
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z6C22C3YPM)
+
 The big sibling of FH Clipper: the same idea (peaks never go above the ceiling), plus a wave shaping section.
 
 ## Features
